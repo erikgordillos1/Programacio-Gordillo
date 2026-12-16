@@ -9,4 +9,7 @@ Modalitat - Tecnologic
 Presentacio:
 Me gusta programar 😊😊😊
 
-<span style="color: green">
+Programes fets:
+1. <a href="https://pyscript.com/@eacce3fe-95bd-43cf-97ad-4625be7c23de/super-tooth/" target="_blank" rel="noopener noreferrer">MasterMind</a>
+
+[gg](https://)
